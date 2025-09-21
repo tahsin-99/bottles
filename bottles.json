@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask Standard Mouth",
+    "brand": "Hydro Flask",
+    "capacity_ml": 621,
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price_usd": 39.95,
+    "is_insulated": true,
+    "in_stock": true,
+    "image_url": "https://example.com/images/hydro-flask-black.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nalgene Tritan Wide Mouth",
+    "brand": "Nalgene",
+    "capacity_ml": 1000,
+    "material": "Plastic",
+    "color": "Blue",
+    "price_usd": 14.99,
+    "is_insulated": false,
+    "in_stock": true,
+    "image_url": "https://example.com/images/nalgene-blue.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Contigo Autoseal Chill",
+    "brand": "Contigo",
+    "capacity_ml": 709,
+    "material": "Stainless Steel",
+    "color": "Red",
+    "price_usd": 24.99,
+    "is_insulated": true,
+    "in_stock": false,
+    "image_url": "https://example.com/images/contigo-red.jpg"
+  },
+  {
+    "id": 4,
+    "name": "CamelBak Eddy+",
+    "brand": "CamelBak",
+    "capacity_ml": 750,
+    "material": "Plastic",
+    "color": "Charcoal",
+    "price_usd": 16.00,
+    "is_insulated": false,
+    "in_stock": true,
+    "image_url": "https://example.com/images/camelbak-charcoal.jpg"
+  },
+  {
+    "id": 5,
+    "name": "S'well Stainless Steel Bottle",
+    "brand": "S'well",
+    "capacity_ml": 500,
+    "material": "Stainless Steel",
+    "color": "White Marble",
+    "price_usd": 35.00,
+    "is_insulated": true,
+    "in_stock": true,
+    "image_url": "https://example.com/images/swell-white-marble.jpg"
+  }
+]
